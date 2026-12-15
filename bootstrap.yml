@@ -65,6 +65,8 @@ tools:
         - '--with-sysroot=@SYSROOT_DIR@'
         - '--disable-werror'
         - '--enable-default-execstack=no'
+        - '--disable-gdb'
+        - '--disable-gdbserver'
     compile:
       - args: ['make', '-j@PARALLELISM@']
       - args: ['make', 'install']

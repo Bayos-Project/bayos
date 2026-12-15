@@ -105,7 +105,7 @@ install dependencies: (meson, ninja, make, nasm, gcc and more)
 - ...
 
 clone this repo:
-- git clone https://github.com/haltingcolt522/bayos-stud
+- git clone https://github.com/Bayos-Project/bayos.git
 
 create build dir:
 - mkdir -pv build && cd build
