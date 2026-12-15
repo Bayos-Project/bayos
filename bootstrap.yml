@@ -3,6 +3,9 @@ general:
 
 sources:
   - name: kernel
+    git: 'https://github.com/Bayos-Project/bayos-kernel.git'
+    branch: 'master'
+    rolling_version: true
   - name: limine
     git: 'https://github.com/limine-bootloader/limine'
     branch: 'v11.x-binary'
@@ -16,7 +19,13 @@ sources:
     branch: 'binutils-2_46-branch'
     rolling_version: true
   - name: mlibc
-  - name: init
+    git: 'https://github.com/Bayos-Project/bayos-mlibc.git'
+    branch: 'master'
+    rolling_version: true
+  - name: base
+    git: 'https://github.com/Bayos-Project/bayos-bayos.git'
+    branch: 'master'
+    rolling_version: true
 
 tools:
   - name: host-limine
@@ -133,8 +142,8 @@ packages:
       - args: ['ninja', 'install']
         environ:
           DESTDIR: '@THIS_COLLECT_DIR@'
-  - name: init
-    from_source: init
+  - name: base
+    from_source: base
     tools_required:
       - gcc
       - binutils
@@ -162,7 +171,7 @@ tasks:
       - kernel
       - limine
       - mlibc
-      - init
+      - base
   - name: iso
     pkgs_required:
       - kernel
