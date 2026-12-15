@@ -23,7 +23,7 @@ sources:
     branch: 'master'
     rolling_version: true
   - name: base
-    git: 'https://github.com/Bayos-Project/bayos-bayos.git'
+    git: 'https://github.com/Bayos-Project/bayos-base.git'
     branch: 'master'
     rolling_version: true
 

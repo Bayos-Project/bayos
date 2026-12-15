@@ -1,5 +1,8 @@
 limine/
 gcc/
+base/
+mlibc/
+kernel/
 binutils/
 .xbstrap/
 !patches/gcc
