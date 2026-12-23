@@ -201,3 +201,5 @@ tasks:
         - 'q35'
         - '-debugcon'
         - 'stdio'
+        - '-smp'
+        - '4'
